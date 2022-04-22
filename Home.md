@@ -3,3 +3,4 @@ Welcome to the burney86-structure wiki!
 * 20v line 2.491 had a xi written next to it, and a gamma was written next to 2.493
 * 22r unnumbered line between 3.86 and 3.87
 * 22r in bottom right diagram with lines between four different words
+* 23r drawing of triangles on the left of the page with note under it
