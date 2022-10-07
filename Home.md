@@ -3,6 +3,8 @@ Welcome to the burney86-structure wiki!
 * 20v line 2.491 had a xi written next to it, and a gamma was written next to 2.493
 * 22r unnumbered line between 3.86 and 3.87
 * 22r in bottom right diagram with lines between four different words
-* 23r drawing of triangles on the left of the page with note under it
-* 25v line 3.283 skipped (line written in margins by later reader)
+* 23r drawing of triangles on the left of the page with a note under it
+* 25v line 3.283 skipped (line written in margins by a later reader)
 * 26r line 3.328 "ἐδήσατο" used instead of "ἐδύσατο"
+* 28v line 3.443 "Λακεδαίμονος" is written strangely, with the alpha written above the lambda. Both connect to the kappa at different points. It doesn't look like a mistake.
+* 28v throughout this page, there were multiple uses of the abbreviation for καὶ, which seemed to be written out more on previous pages.
