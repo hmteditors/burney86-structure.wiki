@@ -20,4 +20,4 @@ Epsilon combines with following letters more readily than any other letter.
 
 | Illustration | Transcription | Note |
 | --- | --- | --- |
-| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.9125,0.5711,0.009459,0.008616&wID=250&CVT=JPEG)
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.8407,0.5840,0.05213,0.01379&wID=250&CVT=JPEG) |θορύβου | Note the form of -ου |
