@@ -1,4 +1,4 @@
-
+> Use width of 100 pixels for illustrations when adding examples.
 
 | Illustration | Transcription | Note |
 | --- | --- | --- |
