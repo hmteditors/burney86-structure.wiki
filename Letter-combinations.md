@@ -3,8 +3,7 @@
 
 ## Combinations starting with epsilon
 
-Epsilon combines with *anything*!
-
+Epsilon combines with following letters more readily than any other letter.
 
 
 | Illustration | Transcription | Note |
