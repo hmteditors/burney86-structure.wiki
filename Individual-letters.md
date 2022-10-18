@@ -17,6 +17,7 @@
 | **Lambda** |  |  |
 | **Mu** |  |  |
 | **Nu** |  |  |
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6733,0.6419,0.01100,0.01379&wID=100&CVT=JPEG)  | ν | |
 | **Xi** |  |  |
 | **Omicron** |  |  |
 | **Pi** |  |  |
