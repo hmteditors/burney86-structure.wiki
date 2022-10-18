@@ -1,4 +1,9 @@
+
+## Epsilon
 Epsilon combines with *anything*!
 
 
-https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6298,0.6557,0.07743,0.01930&wID=200&CVT=JPEG
+
+| Illustration | Transcription | Note |
+| --- | --- | --- |
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6298,0.6557,0.07743,0.01930&wID=200&CVT=JPEG) | | |
