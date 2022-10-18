@@ -1,5 +1,7 @@
 Letters or groups of letters at the ends of words often have a very terse cursive form.
 
+> **Note that we transcribe these as alternate letter forms, *not* as abbreviations**!
+
 
 
 
