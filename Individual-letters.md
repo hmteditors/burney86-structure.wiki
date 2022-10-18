@@ -9,6 +9,8 @@
 | Illustration | Transcription | Note |
 | --- | --- | --- |
 |  ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.5607,0.6143,0.01870,0.01654&wID=100&CVT=JPEG) | ή | Eta normally starts with a high vertical hasta (above the middle guide line).  Like this example, it is not always rounded like modern printed forms. |
+| https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6179,0.5978,0.009899,0.01017&wID=100&CVT=JPEG | η | Semi-uncial form |
+
 
 ## Theta
 ## Iota
