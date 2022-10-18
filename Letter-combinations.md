@@ -1,3 +1,5 @@
+> *NB: Please use width of 200 pixels when adding examples.**
+
 
 ## Combinations starting with epsilon
 
