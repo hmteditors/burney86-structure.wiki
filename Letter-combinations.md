@@ -1,9 +1,10 @@
 
-## Epsilon
+## Combinations starting with epsilon
+
 Epsilon combines with *anything*!
 
 
 
 | Illustration | Transcription | Note |
 | --- | --- | --- |
-| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6298,0.6557,0.07743,0.01930&wID=200&CVT=JPEG) | | |
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6298,0.6557,0.07743,0.01930&wID=200&CVT=JPEG) | δεπάεσσι | |
