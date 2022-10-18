@@ -3,13 +3,11 @@ Letters or groups of letters at the ends of words often have a very terse cursiv
 
 
 
-| Illustration | Transcription | Note |
-| --- | --- | --- |
-| **-εν** | | |
-| **-ον** | | |
-| **-ων** | | | 
-| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.8405,0.6074,0.04509,0.01344&wID=250&CVT=JPEG) | ποικίλλων | |
-| **-ως** | | | 
-| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.8344,0.5671,0.04729,0.01758&wID=250&CVT=JPEG) |   πιθανῶς | Looks like a sideways S. Note the circumflex added above it here. |
+| Termination | Illustration | Transcription | Note |
+| --- | --- | --- | --- |
+| **-εν** | | | |
+| **-ον** | | | |
+| **-ων** | ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.8405,0.6074,0.04509,0.01344&wID=250&CVT=JPEG) | ποικίλλων | |
+| **-ως** | ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.8344,0.5671,0.04729,0.01758&wID=250&CVT=JPEG) |   πιθανῶς | Looks like a sideways S. Note the circumflex added above it here. |
 
 
