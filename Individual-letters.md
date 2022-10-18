@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | **Alpha** |  |  |
 | **Beta** |  |  |
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.7180,0.6419,0.01342,0.01206&wID=100&CVT=JPEG)  |β | Starts at middle guide line, rounded bottom of curve, returns to middle guide line before terminating at bottom line. |
 | **Gamma** |  |  |
 | **Delta** |  |  |
 | **Epsilon** |  |  |
