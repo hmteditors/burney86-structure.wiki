@@ -10,4 +10,4 @@ Epsilon combines with *anything*!
 | Illustration | Transcription | Note |
 | --- | --- | --- |
 | ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.6298,0.6557,0.07743,0.01930&wID=200&CVT=JPEG) | δεπάεσσι | |
-| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.4303,0.6536,0.08029,0.02378&wID=5000&CVT=JPEG) | ἐοινοχόει: | |
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.4303,0.6536,0.08029,0.02378&wID=5000&CVT=JPEG) | ἐωνοχόει: | |
