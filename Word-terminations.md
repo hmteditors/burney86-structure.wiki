@@ -7,7 +7,6 @@ Letters or groups of letters at the ends of words often have a very terse cursiv
 | --- | --- | --- |
 | **-εν** | | |
 | **-ον** | | |
-
 | **-ων** | | | 
 | ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.8405,0.6074,0.04509,0.01344&wID=250&CVT=JPEG) | ποικίλλων | |
 | **-ως** | | | 
