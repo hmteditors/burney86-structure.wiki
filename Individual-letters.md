@@ -17,6 +17,7 @@
 | **Iota** | | |
 | ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f029r.tif&RGN=0.2529,0.2131,0.02882,0.01499&wID=100&CVT=JPEG) | τῷ | Always written adscript, even if tiny as here. |
 | **Kappa** |  |  |
+| ![](https://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/citebl/burney86imgs/v1/burney_ms_86_f028v.tif&RGN=0.9125,0.5711,0.009459,0.008616&wID=100&CVT=JPEG) | κ | Left hasta starts *above* the middle guide line.  Compare beta. | 
 | **Lambda** |  |  |
 | **Mu** |  |  |
 | **Nu** |  |  |
