@@ -1,4 +1,10 @@
-Use these pages to add observations of particular paleographic features in the Burney 86 manuscript.
+
+## THIS GUIDE IS MOVING
+
+It's migrating to [this automatically built page](https://github.com/hmteditors/burney86-structure/blob/main/paleography-guide.md#ancient-markup)
+
+
+Initial notes:
 
 - [[Individual letters]]
 - [[Word terminations]]
