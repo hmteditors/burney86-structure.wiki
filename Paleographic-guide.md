@@ -9,5 +9,5 @@ Initial notes:
 - [[Individual letters]]
 - [[Word terminations]]
 - [[Letter combinations]]
-- [[Numbers]]
+- Numbers:  **moved**
 - [[Ancient markup]]
