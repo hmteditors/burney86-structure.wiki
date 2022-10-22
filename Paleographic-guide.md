@@ -10,4 +10,4 @@ Initial notes:
 - [[Word terminations]]
 - [[Letter combinations]]
 - Numbers:  **moved**
-- [[Ancient markup]]
+- Ancient markup: **moved**
