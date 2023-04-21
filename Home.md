@@ -9,3 +9,4 @@ Welcome to the burney86-structure wiki!
 * 28v line 3.443 "Λακεδαίμονος" is written strangely, with the alpha written above the lambda. Both connect to the kappa at different points. It doesn't look like a mistake.
 * 28v throughout this page, there were multiple uses of the abbreviation for καὶ, which seemed to be written out more on previous pages.
 * 29r line 4.24, "χόλος" is written instead of "χόλον", but the scribe corrected it by writing a nu over the sigma. 
+* 29r line 4.33, "ἐϋκτήμενον" is written instead of "ἐϋκτίμενον." This seems like a mistake since "ἐϋκτήμενον" does not fit into the meter, and a later reader wrote in an iota over the eta.
